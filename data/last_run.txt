@@ -1,17 +1,17 @@
-[domod] 68 products from 17 searches (0 errors) via cards
-[imtec] 25 products from 12 searches (0 errors) via embedded
+[domod] 77 products from 17 searches (0 errors) via cards
+[imtec] 26 products from 12 searches (0 errors) via embedded
 [technoshop] 74 products from 8 searches (0 errors) via cards
-[tehnodepo] 305 products from 19 searches (0 errors) via cards
+[tehnodepo] 304 products from 19 searches (0 errors) via cards
 [topizbor] 176 products from 21 searches (0 errors) via cards
-[bijelatehnika] 408 products from 21 searches (0 errors) via selectors
+[bijelatehnika] 401 products from 20 searches (0 errors) via selectors
 [bingo] 87 products from 12 searches (0 errors) via cards
-[fontele] 123 products from 12 searches (0 errors) via cards
-[genelec] 34 products from 2 searches (0 errors) via cards
+[fontele] 121 products from 12 searches (0 errors) via cards
+[genelec] 33 products from 2 searches (0 errors) via cards
 [procomp] 26 products from 2 searches (0 errors) via embedded
 [viva] 136 products from 2 searches (0 errors) via jsonmap
-[jysk] 56 products from 3 searches (0 errors) via cards
+[jysk] 55 products from 3 searches (0 errors) via cards
 [ezam] 12 products from 2 searches (0 errors) via cards
-[domavija] 60 products from 6 searches (0 errors) via cards
+[domavija] 56 products from 6 searches (0 errors) via cards
 [laurel] 32 products from 4 searches (0 errors) via cards
-Telegram: sent 2 alerts
-Done: 1622 products from 15/15 shops in 455s
+Telegram: sent 19 alerts
+Done: 1616 products from 15/15 shops in 475s
