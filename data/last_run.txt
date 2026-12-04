@@ -13,5 +13,5 @@
 [ezam] 12 products from 2 searches (0 errors) via cards
 [domavija] 56 products from 6 searches (0 errors) via cards
 [laurel] 37 products from 4 searches (0 errors) via cards
-Telegram: sent 3 alerts
-Done: 1620 products from 15/15 shops in 253s
+Telegram: sent 33 alerts
+Done: 1620 products from 15/15 shops in 247s
