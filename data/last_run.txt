@@ -9,8 +9,8 @@
 [genelec] 33 products from 2 searches (0 errors) via cards
 [procomp] 26 products from 2 searches (0 errors) via embedded
 [viva] 127 products from 2 searches (0 errors) via jsonmap
-[jysk] 57 products from 3 searches (0 errors) via cards
+[jysk] 55 products from 3 searches (0 errors) via cards
 [ezam] 12 products from 2 searches (0 errors) via cards
 [domavija] 56 products from 6 searches (0 errors) via cards
 [laurel] 37 products from 4 searches (0 errors) via cards
-Done: 1595 products from 15/15 shops in 247s
+Done: 1593 products from 15/15 shops in 457s
