@@ -3,15 +3,14 @@
 [technoshop] 74 products from 8 searches (0 errors) via cards
 [tehnodepo] 312 products from 19 searches (0 errors) via cards
 [topizbor] 176 products from 19 searches (0 errors) via cards
-[bijelatehnika] 381 products from 19 searches (0 errors) via selectors
+[bijelatehnika] 376 products from 19 searches (0 errors) via selectors
 [bingo] 85 products from 12 searches (0 errors) via cards
 [fontele] 118 products from 12 searches (0 errors) via cards
 [genelec] 37 products from 2 searches (0 errors) via cards
 [procomp] 26 products from 2 searches (0 errors) via embedded
 [viva] 128 products from 2 searches (0 errors) via jsonmap
-[jysk] 55 products from 3 searches (0 errors) via cards
+[jysk] 56 products from 3 searches (0 errors) via cards
 [ezam] 12 products from 2 searches (0 errors) via cards
 [domavija] 56 products from 6 searches (0 errors) via cards
 [laurel] 37 products from 4 searches (0 errors) via cards
-Telegram: sent 2 alerts
-Done: 1606 products from 15/15 shops in 260s
+Done: 1602 products from 15/15 shops in 434s
