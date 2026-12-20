@@ -1,7 +1,7 @@
 [domod] 82 products from 17 searches (0 errors) via cards
 [imtec] 26 products from 12 searches (0 errors) via embedded
 [technoshop] 73 products from 8 searches (0 errors) via cards
-[tehnodepo] 311 products from 19 searches (0 errors) via cards
+[tehnodepo] 47 products from 10 searches (6 errors) via cards
 [topizbor] 176 products from 19 searches (0 errors) via cards
 [bijelatehnika] 360 products from 18 searches (0 errors) via selectors
 [bingo] 85 products from 12 searches (0 errors) via cards
@@ -13,4 +13,4 @@
 [ezam] 12 products from 2 searches (0 errors) via cards
 [domavija] 56 products from 6 searches (0 errors) via cards
 [laurel] 37 products from 4 searches (0 errors) via cards
-Done: 1580 products from 15/15 shops in 253s
+Done: 1316 products from 15/15 shops in 236s
