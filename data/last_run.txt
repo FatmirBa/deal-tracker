@@ -13,4 +13,4 @@
 [ezam] 12 products from 2 searches (0 errors) via cards
 [domavija] 56 products from 6 searches (0 errors) via cards
 [laurel] 37 products from 4 searches (0 errors) via cards
-Done: 1252 products from 14/15 shops in 438s
+Done: 1252 products from 14/15 shops in 242s
