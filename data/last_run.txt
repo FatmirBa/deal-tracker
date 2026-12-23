@@ -5,12 +5,12 @@
 [topizbor] 176 products from 19 searches (0 errors) via cards
 [bijelatehnika] 346 products from 18 searches (0 errors) via selectors
 [bingo] 84 products from 12 searches (0 errors) via cards
-[fontele] 118 products from 12 searches (0 errors) via cards
-[genelec] 32 products from 2 searches (0 errors) via cards
+[fontele] 119 products from 12 searches (0 errors) via cards
+[genelec] 35 products from 2 searches (0 errors) via cards
 [procomp] 26 products from 2 searches (0 errors) via embedded
 [viva] 127 products from 2 searches (0 errors) via jsonmap
-[jysk] 54 products from 3 searches (0 errors) via cards
-[ezam] 12 products from 2 searches (0 errors) via cards
-[domavija] 56 products from 6 searches (0 errors) via cards
-[laurel] 37 products from 4 searches (0 errors) via cards
-Done: 1252 products from 14/15 shops in 242s
+[jysk] 55 products from 3 searches (0 errors) via cards
+[ezam] 0 products from 1 searches (1 errors) via None
+[domavija] 0 products from 2 searches (2 errors) via None
+[laurel] 0 products from 1 searches (1 errors) via None
+Done: 1152 products from 11/15 shops in 208s
