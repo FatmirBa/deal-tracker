@@ -6,11 +6,11 @@
 [bijelatehnika] 335 products from 16 searches (0 errors) via selectors
 [bingo] 84 products from 12 searches (0 errors) via cards
 [fontele] 115 products from 12 searches (0 errors) via cards
-[genelec] 33 products from 2 searches (0 errors) via cards
+[genelec] 34 products from 2 searches (0 errors) via cards
 [procomp] 26 products from 2 searches (0 errors) via embedded
 [viva] 127 products from 2 searches (0 errors) via jsonmap
 [jysk] 54 products from 3 searches (0 errors) via cards
 [ezam] 12 products from 2 searches (0 errors) via cards
 [domavija] 56 products from 6 searches (0 errors) via cards
 [laurel] 37 products from 4 searches (0 errors) via cards
-Done: 1245 products from 14/15 shops in 383s
+Done: 1246 products from 14/15 shops in 229s
