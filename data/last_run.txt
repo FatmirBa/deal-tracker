@@ -11,7 +11,6 @@
 [viva] 127 products from 2 searches (0 errors) via jsonmap
 [jysk] 55 products from 3 searches (0 errors) via cards
 [ezam] 12 products from 2 searches (0 errors) via cards
-[domavija] 25 products from 4 searches (1 errors) via cards
+[domavija] 56 products from 6 searches (0 errors) via cards
 [laurel] 37 products from 4 searches (0 errors) via cards
-Telegram: sent 4 alerts
-Done: 1207 products from 14/15 shops in 375s
+Done: 1238 products from 14/15 shops in 214s
