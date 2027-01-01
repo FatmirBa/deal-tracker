@@ -22,16 +22,16 @@
   "count": 0,
   "method": null,
   "render": false,
-  "at": "2026-12-31T23:45:00.859518+00:00",
+  "at": "2027-01-01T23:53:12.161424+00:00",
   "home_status": 200,
   "error": null
  },
  "laurel": {
-  "search": null,
+  "search": "https://www.laurelshop.ba/?post_type=product&dgwt_wcas=1&s={q}",
   "count": 8,
   "method": "cards",
   "render": false,
-  "at": "2026-12-30T21:52:30.162102+00:00",
+  "at": "2027-01-01T23:53:12.161424+00:00",
   "home_status": 200,
   "error": null
  },
@@ -49,7 +49,7 @@
   "count": 0,
   "method": null,
   "render": false,
-  "at": "2026-12-31T23:45:00.859518+00:00",
+  "at": "2027-01-01T23:53:12.161424+00:00",
   "home_status": 200,
   "error": null
  }
